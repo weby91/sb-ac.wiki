@@ -88,6 +88,28 @@ The main feature of the app is the FactScreen, implemented in `app/src/main/java
 
 While not directly visible in the provided file list, the presence of `FactViewModelInstrumentedTest.kt` suggests that there's a FactViewModel responsible for managing the UI state and business logic for the FactScreen. It likely interacts with use cases to fetch and process facts.
 
+#### Custom Quiz Generation Endpoint
+
+A new endpoint has been created using Python to generate quizzes. This endpoint utilizes both the OpenAI and Claude APIs to generate quizzes based on given facts. This allows for dynamic and intelligent quiz creation, enhancing the user experience with varied and relevant questions.
+
+### Translation API
+
+The Translation API is defined in `app/src/main/java/jp/speakbuddy/edisonandroidexercise/data/remote/TranslationApi.kt`. It provides functionality to translate text.
+
+#### Custom Translation Endpoint
+
+A new endpoint has been created using Go (Golang) to handle translations. This endpoint integrates with the Google Translate API, providing robust and accurate translation capabilities. This allows the app to offer multilingual support, enhancing accessibility for users across different languages.
+
+### Integration in the App
+
+These APIs are likely used in the data layer of the application, specifically in repository implementations. The repositories would use these APIs to fetch data, which would then be processed and passed up through use cases to the presentation layer.
+
+For example:
+- A `QuizRepository` might use the `QuizApi` to fetch quizzes based on facts displayed in the app.
+- A `TranslationRepository` could use the `TranslationApi` to provide translations of facts or quiz questions, enabling multi-language support in the app.
+
+The use of custom endpoints for both quiz generation and translation demonstrates a commitment to providing unique and high-quality features in the app. The integration of advanced AI models (OpenAI and Claude) for quiz generation and the use of a reliable translation service (Google Translate) showcases the app's sophisticated backend support.
+
 ## Development Practices
 
 1. **Kotlin**: The project is written in Kotlin, as evidenced by the `.kt` file extensions.
