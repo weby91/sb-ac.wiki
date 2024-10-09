@@ -28,8 +28,6 @@ This Android application is built using modern Android development practices and
 - gradle/
   - libs.versions.toml
 
-## Project Structure
-
 The project follows a modular architecture with separate modules for different concerns:
 
 1. `app`: Main application module
