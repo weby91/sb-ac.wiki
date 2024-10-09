@@ -6,16 +6,36 @@ This Android application is built using modern Android development practices and
 
 ## Project Structure
 
-The project follows a standard Android project structure with some key files and directories:
+- app/
+  - src/
+    - androidTest/java/jp/speakbuddy/edisonandroidexercise/
+      - FactViewModelInstrumentedTest.kt
+      - HiltTestRunner.kt
+      - presentation/fact/FactViewModelInstrumentedTest.kt
+    - test/java/jp/speakbuddy/edisonandroidexercise/
+      - FactViewModelTest.kt
+      - presentation/fact/FactViewModelTest.kt
+  - build.gradle.kts
+- feature/
+  - fact/
+    - src/main/java/jp/speakbuddy/edisonandroidexercise/
+      - FactViewModel.kt
+- data/
+  - src/main/java/jp/speakbuddy/edisonandroidexercise/di/
+    - AppModule.kt
+- testutils/
+  - build.gradle.kts
+- gradle/
+  - libs.versions.toml
 
-- `gradle/libs.versions.toml`: Centralized dependency management
-- `build.gradle.kts`: Project-level build configuration
-- `app/build.gradle.kts`: App-level build configuration
-- `.github/workflows/android.yml`: GitHub Actions workflow for CI/CD
-- `app/src/`: Source code directory
-  - `main/`: Main application code
-  - `androidTest/`: Instrumented tests
+## Project Structure
 
+The project follows a modular architecture with separate modules for different concerns:
+
+1. `app`: Main application module
+2. `feature:fact`: Feature module for fact-related functionality
+3. `data`: Data layer module
+4. `testutils`: Test utilities module
 ## Architecture
 
 The project implements Clean Architecture, which separates the application into three main layers:
