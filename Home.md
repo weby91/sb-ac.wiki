@@ -1,5 +1,10 @@
 # Weby Android Exercise - Speak Buddy
 
+![](https://ibb.co.com/GM18tk1)
+![](https://ibb.co.com/m6RTp0B)
+![](https://ibb.co.com/B2wMfB9)
+
+
 ## Project Overview
 
 This Android application is built using modern Android development practices and libraries. It demonstrates the implementation of a fact-related feature, likely displaying random facts to users. The project follows Clean Architecture principles, separating concerns into data, domain, and presentation layers.
